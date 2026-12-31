@@ -1,6 +1,6 @@
 module github.com/facebookincubator/go-belt
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/DataDog/gostackparse v0.7.0
@@ -36,7 +36,7 @@ require (
 	go.uber.org/multierr v1.10.0 // indirect
 	golang.org/x/exp v0.0.0-20230519143937-03e91628a987 // indirect
 	golang.org/x/sys v0.28.0 // indirect
-	golang.org/x/text v0.21.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	google.golang.org/protobuf v1.36.1 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
